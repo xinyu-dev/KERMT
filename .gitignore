@@ -140,7 +140,28 @@ exampledata/finetune/*.npz
 
 # Local-only datasets and trained models (not intended for upstream)
 model/
+results/
+test_run/
 tests/data/Biogen_for_grover/
 tests/data/ChEMBL_MT/
 tests/data/ZINC15_ChEMBL/
 tests/data/openadmet/
+
+# Local-only skill-eval tracker and project-scope skill overlay (not for upstream)
+kermt-skill-eval.md
+.claude/
+
+# Throwaway artifacts from tutorial/04 (created only when the notebook runs)
+tutorial/feature_demo/
+
+# Tutorial example data: keep the starting inputs (smis_only.csv, finetune/*.csv,
+# pretrain/), ignore artifacts the notebooks generate when run.
+data/smis_only.clean.csv
+data/smis_only.invalid.log
+data/smis_only.npz
+data/smis_only/
+data/smis_only_split/
+data/finetune/*.npz
+
+# Pretrained weight checkpoints (downloaded, not for upstream)
+reference_pretrained_models/
